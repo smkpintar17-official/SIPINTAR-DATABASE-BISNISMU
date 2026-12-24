@@ -2,7 +2,7 @@
   PENTING: Ganti APPS_SCRIPT_URL dengan URL Web App Google Apps Script
   setelah Code.gs dipasang dan di-deploy.
 */
-const APPS_SCRIPT_URL = "PASTE_GOOGLE_APPS_SCRIPT_WEB_APP_URL_HERE";
+const APPS_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbzRctUNokTLJ0e5Km2YXtO8B1Y42nrtTSssJlFYPzvSn72COWwbiHMDVSCJZAgKdvyj/exec";
 const WHATSAPP_NUMBER = "6285124161218";
 
 const form = document.getElementById("businessForm");
